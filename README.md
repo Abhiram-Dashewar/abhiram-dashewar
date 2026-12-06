@@ -62,7 +62,7 @@ These are projects I've built or am currently working on. Small projects, real l
   <a href="https://github.com/Abhiram-Dashewar/TrafficLighitsIno">View the project on GitHub →</a>
 </details open>
 
-<details>
+<details open>
   <summary><b>🔢 DIY 7-segment display</b></summary>
   <br/>
   A number display made from individual LEDs and an Arduino Uno. This project helped me understand how display segments work.
