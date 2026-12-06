@@ -59,6 +59,7 @@ These are projects I've built or am currently working on. Small projects, real l
   <summary><b>🚦 Arduino traffic light controller</b></summary>
   <br/>
   A four-road traffic light setup made with an Arduino Uno, LEDs and resistors. I built it to practise pins, timing and simple control logic.
+  <a href="https://github.com/Abhiram-Dashewar/TrafficLighitsIno">View the project on GitHub →</a>
 </details>
 
 <details>
