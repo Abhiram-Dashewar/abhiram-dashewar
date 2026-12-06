@@ -95,7 +95,7 @@ These are projects I've built or am currently working on. Small projects, real l
 ## My toolkit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=Linux,Kali Linux,Arduino,python,c,js,html,css,react,flask,linux,kali,git,github,arduino"/>
+  <img src="https://skillicons.dev/icons?i=linux,kali,arduino,python,c,js,html,css,react,flask,git,github" alt="Linux, Kali Linux, Arduino, Python, C, JavaScript, HTML, CSS, React, Flask, Git and GitHub"/>
 </p>
 
 I know some tools better than others. I'm still learning, and I'll add more as I use them in real projects.
