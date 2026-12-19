@@ -55,14 +55,14 @@
 
 These are projects I've built or am currently working on. Small projects, real learning.
 
-<details open>
+<details>
   <summary><b>🚦 Arduino traffic light controller</b></summary>
   <br/>
   A four-road traffic light setup made with an Arduino Uno, LEDs and resistors. I built it to practise pins, timing and simple control logic.
   <a href="https://github.com/Abhiram-Dashewar/TrafficLighitsIno">View the project on GitHub →</a>
-</details open>
+</details>
 
-<details open>
+<details>
   <summary><b>🔢 DIY 7-segment display</b></summary>
   <br/>
   A number display made from individual LEDs and an Arduino Uno. This project helped me understand how display segments work.
@@ -70,13 +70,13 @@ These are projects I've built or am currently working on. Small projects, real l
   <a href="https://github.com/Abhiram-Dashewar/Ardunio-7-Segment-Display">View the project on GitHub →</a>
 </details>
 
-<details open>
+<details>
   <summary><b>📂 LocalDrop</b></summary>
   <br/>
   A small file-sharing tool made with Python and Flask. It lets devices on the same Wi-Fi network share files and text without needing the internet.
 </details>
 
-<details open>
+<details>
   <summary><b>🏠 Smart-room assistant · In progress</b></summary>
   <br/>
   I'm working towards a room assistant using an ESP32, a relay board, a spare Android phone and a Bluetooth speaker. The idea is simple: use voice commands to control room lights and set modes like Study Mode.
